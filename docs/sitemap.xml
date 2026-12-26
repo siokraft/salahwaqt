@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://salahwaqt.siokraft.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://salahwaqt.siokraft.com/assets/today-screen.webp</image:loc>
     </image:image>
@@ -21,6 +21,6 @@
   </url>
   <url>
     <loc>https://salahwaqt.siokraft.com/release-notes.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>

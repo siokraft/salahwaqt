@@ -22,7 +22,7 @@ body > main {
   --header-text: oklch(21% 0.006 285.885);
   --header-link: oklch(44.2% 0.017 285.786);
   --header-link-hover: var(--header-text);
-  --header-accent: #8f6b00;
+  --header-accent: #d4a017;
   border-bottom: 1px solid var(--header-border);
   font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;

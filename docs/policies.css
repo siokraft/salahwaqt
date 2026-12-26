@@ -4,14 +4,14 @@
   --text: #18181b;
   --muted: #52525b;
   --border: #e4e4e7;
-  --accent: #755600;
+  --accent: #d4a017;
   --highlight: #fff9e1;
   --site-link: oklch(44.2% 0.017 285.786);
   font-family: system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #111113;
+    --background: #121212;
     --text: #f4f4f5;
     --muted: #c3c3cb;
     --border: #34343a;

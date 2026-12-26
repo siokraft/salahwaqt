@@ -7,7 +7,8 @@
   <title>Salah Waqt Release Notes</title>
   <meta name="description" content="See what changed in each Salah Waqt release for Windows and Linux, including prayer reminders, calendar updates, and app fixes.">
   <meta name="author" content="SIOKRAFT">
-  <meta name="robots" content="max-image-preview:large">
+  <meta name="application-name" content="Salah Waqt">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#f5b301">
   <link rel="canonical" href="https://salahwaqt.siokraft.com/release-notes.html">
 
@@ -35,21 +36,42 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": "https://salahwaqt.siokraft.com/release-notes.html#webpage",
-    "url": "https://salahwaqt.siokraft.com/release-notes.html",
-    "name": "Salah Waqt Release Notes",
-    "description": "See what changed in each Salah Waqt release for Windows and Linux, including prayer reminders, calendar updates, and app fixes.",
-    "inLanguage": "en",
-    "isPartOf": {
-      "@id": "https://salahwaqt.siokraft.com/#website"
-    },
-    "publisher": {
-      "@id": "https://salahwaqt.siokraft.com/#publisher"
-    },
-    "about": {
-      "@id": "https://salahwaqt.siokraft.com/#app"
-    }
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://salahwaqt.siokraft.com/release-notes.html#webpage",
+        "url": "https://salahwaqt.siokraft.com/release-notes.html",
+        "name": "Salah Waqt Release Notes",
+        "description": "See what changed in each Salah Waqt release for Windows and Linux, including prayer reminders, calendar updates, and app fixes.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://salahwaqt.siokraft.com/#website"
+        },
+        "publisher": {
+          "@id": "https://salahwaqt.siokraft.com/#publisher"
+        },
+        "about": {
+          "@id": "https://salahwaqt.siokraft.com/#app"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Salah Waqt",
+            "item": "https://salahwaqt.siokraft.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Release Notes",
+            "item": "https://salahwaqt.siokraft.com/release-notes.html"
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -82,11 +104,21 @@
   <main id="main" class="site-container site-page-content">
     <h1>Release Notes</h1>
 
-    <section aria-labelledby="v1-0-2">
+    <section aria-labelledby="v1-0-3">
       <div class="release-heading">
-        <h2 id="v1-0-2">v1.0.2</h2>
+        <h2 id="v1-0-3">v1.0.3</h2>
         <span class="release-badge">Latest</span>
       </div>
+      <ul class="release-points">
+        <li>Refined the app icon in neutral obsidian with slightly fuller framing so Windows 10 Start tiles keep the dark background and white text, synced across Windows and Linux.</li>
+        <li>Transparent system tray icon across Windows and Linux.</li>
+        <li>Brighter, cleaner classic gold accent in light mode.</li>
+        <li>New original sun and moon icons on the sky curves and compressed app images for lighter loading.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="v1-0-2">
+      <h2 id="v1-0-2">v1.0.2</h2>
       <ul class="release-points">
         <li>Microsoft Store builds stay hidden in the system tray at Windows sign-in instead of opening the main window.</li>
         <li>Clean shutdown and automatic tray relaunch during Windows and Microsoft Store updates.</li>
